@@ -1,5 +1,4 @@
 # Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/hulu.list
-DOMAIN,hulu.playback.edge.bamgrid.com
 DOMAIN-SUFFIX,112263.com
 DOMAIN-SUFFIX,callhulu.com
 DOMAIN-SUFFIX,findyourlimits.com
@@ -47,3 +46,4 @@ DOMAIN-SUFFIX,payhulu.com
 DOMAIN-SUFFIX,registerhulu.com
 DOMAIN-SUFFIX,thehulubraintrust.com
 DOMAIN-SUFFIX,wwwhuluplus.com
+DOMAIN,hulu.playback.edge.bamgrid.com
